@@ -32,7 +32,7 @@ export default function ContactForm() {
       const body = encodeURIComponent(
         `Name: ${formData.get("name")}\nEmail: ${formData.get("email")}\nCompany: ${formData.get("company")}\nInterested in: ${formData.get("interest")}\n\n${formData.get("message")}`
       );
-      window.location.href = `mailto:hello@kymglobalinsights.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:info@kymgl.com?subject=${subject}&body=${body}`;
       return;
     }
 
@@ -152,8 +152,8 @@ export default function ContactForm() {
       {status === "error" && (
         <p className="text-sm text-red-600">
           Something went wrong. Please try again or email us directly at{" "}
-          <a href="mailto:hello@kymglobalinsights.com" className="underline">
-            hello@kymglobalinsights.com
+          <a href="mailto:info@kymgl.com" className="underline">
+            info@kymgl.com
           </a>
           .
         </p>

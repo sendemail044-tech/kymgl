@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kymglobalinsights.com/sitemap.xml
+Sitemap: https://kymgl.com/sitemap.xml

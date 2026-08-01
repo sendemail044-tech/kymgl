@@ -16,7 +16,7 @@ const sora = Sora({
   display: "swap",
 });
 
-const siteUrl = "https://kymglobalinsights.com";
+const siteUrl = "https://kymgl.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

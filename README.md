@@ -45,11 +45,12 @@ vercel
   `POST` with `FormData`), then add the env var in Vercel:
   `NEXT_PUBLIC_FORM_ENDPOINT=https://formspree.io/f/xxxxxxx`.
   Without it, the form falls back to opening a `mailto:` draft.
-- **Email address**: replace the placeholder `hello@kymglobalinsights.com`
-  in `components/Footer.tsx`, `components/ContactForm.tsx`, and
-  `app/contact/page.tsx` with your real inbox.
-- **Domain**: update `siteUrl` in `app/layout.tsx` and `app/sitemap.ts` once
-  you have a live domain, so SEO metadata and the sitemap are correct.
+- **Email address**: `info@kymgl.com` is used in `components/Footer.tsx`,
+  `components/ContactForm.tsx`, and `app/contact/page.tsx` — update if this
+  changes.
+- **Domain**: `siteUrl` in `app/layout.tsx` and `app/sitemap.ts` is set to
+  `https://kymgl.com`. Point Vercel at that domain (or update these if a
+  different domain is used).
 - **Logo**: the header/footer use a lightweight inline SVG wordmark
   (`components/Logo.tsx`). Swap it for a real logo file if you have one.
 

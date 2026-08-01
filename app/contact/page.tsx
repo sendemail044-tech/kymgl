@@ -51,10 +51,10 @@ export default function ContactPage() {
                     Email
                   </h3>
                   <a
-                    href="mailto:hello@kymglobalinsights.com"
+                    href="mailto:info@kymgl.com"
                     className="mt-1 block text-sm text-navy-500 hover:text-teal-600"
                   >
-                    hello@kymglobalinsights.com
+                    info@kymgl.com
                   </a>
                 </div>
               </div>

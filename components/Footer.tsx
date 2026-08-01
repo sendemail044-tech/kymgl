@@ -65,10 +65,10 @@ export default function Footer() {
           </ul>
           <div className="mt-6 space-y-2 text-sm text-navy-300">
             <a
-              href="mailto:hello@kymglobalinsights.com"
+              href="mailto:info@kymgl.com"
               className="block transition-colors hover:text-teal-300"
             >
-              hello@kymglobalinsights.com
+              info@kymgl.com
             </a>
           </div>
         </div>
