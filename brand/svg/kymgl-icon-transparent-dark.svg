@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 34 34" role="img" aria-label="KYM Global Insights">
+  <!-- Mark only, no background. For placing on LIGHT backgrounds. -->
+  <path d="M11 21L17 12L24 19" stroke="#0f2039" stroke-opacity="0.45" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="11" cy="21" r="3.4" fill="#219e95"/>
+  <circle cx="17" cy="12" r="3.4" fill="#0f2039"/>
+  <circle cx="24" cy="19" r="3.4" fill="#3fbdb2"/>
+</svg>
